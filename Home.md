@@ -1,1 +1,2 @@
-Welcome to the cdot wiki!
+* [[Create data from scratch]]
+* [[Transcript JSON format]]
