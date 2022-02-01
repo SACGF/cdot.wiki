@@ -33,8 +33,6 @@ Exons are sorted in genomic order
 
 ### Other examples
 
-If we plan on 
-
 Ensembl have 
 
 https://rest.ensembl.org/documentation/info/lookup
@@ -43,4 +41,4 @@ Looks to have enough for us to be able to create records for HGVS, eg:
 
 https://rest.ensembl.org/lookup/id/ENSG00000179348?expand=1;content-type=application/json
 
-Would be good to get Ensembl to include all (including historical) and also have RefSeq adopt etc
+However Ensembl do not provide all historical transcript versions
