@@ -7,7 +7,7 @@ export CDOT_DATA_DIR=/data/cdot # Change to wherever
 cd ${CDOT_DATA_DIR}
 git clone https://github.com/SACGF/cdot
 
-python3 -m pip install pyreference cdot
+python3 -m pip install cdot HTSeq  # Need HTSeq to create data
 ```
 
 ### RefSeq
