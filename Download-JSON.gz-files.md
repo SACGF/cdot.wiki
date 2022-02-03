@@ -14,7 +14,7 @@ You only need ONE of the combined 37/38 file or individual genome builds, not bo
 
 ### Loading in HGVS libraries
 
-You can pass a list of JSON.gz files to the HGVS loaders, eg:
+You can pass a list of JSON.gz files to the HGVS loaders, eg to load both RefSeq and Ensembl:
 
 ```
 local_json = [
