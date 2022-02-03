@@ -1,4 +1,6 @@
-Most users of cdot will use the REST API or download existing JSON files, so some dependencies are not installed.
+### Install Dependencies
+
+Most users of cdot will use the REST API or download existing JSON files, so these extra dependencies are not installed by default with the package.
 
 
 ```
