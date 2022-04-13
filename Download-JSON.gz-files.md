@@ -2,15 +2,15 @@ You only need ONE of the combined 37/38 file or individual genome builds, not bo
 
 ### RefSeq
 
-* [RefSeq 37+38](http://cdot.cc/download/cdot-0.2.1.refseq.grch37_grch38.json.gz) - 70Mb
-* [RefSeq 37 only](http://cdot.cc/download/cdot-0.2.1.refseq.grch37.json.gz) - 25Mb
-* [RefSeq 38 only](http://cdot.cc/download/cdot-0.2.1.refseq.grch38.json.gz) - 50Mb
+* [RefSeq 37+38](http://cdot.cc/download/cdot-0.2.4.refseq.grch37_grch38.json.gz) - 70Mb
+* [RefSeq 37 only](http://cdot.cc/download/cdot-0.2.4.refseq.grch37.json.gz) - 25Mb
+* [RefSeq 38 only](http://cdot.cc/download/cdot-0.2.4.refseq.grch38.json.gz) - 50Mb
 
 ### Ensembl
 
-* [Ensembl 37+38](http://cdot.cc/download/cdot-0.2.1.ensembl.grch37_grch38.json.gz) - 53Mb
-* [Ensembl 37 only](http://cdot.cc/download/cdot-0.2.1.ensembl.grch37.json.gz) - 22Mb
-* [Ensembl 38 only](http://cdot.cc/download/cdot-0.2.1.ensembl.grch38.json.gz) - 34Mb
+* [Ensembl 37+38](http://cdot.cc/download/cdot-0.2.4.ensembl.grch37_grch38.json.gz) - 53Mb
+* [Ensembl 37 only](http://cdot.cc/download/cdot-0.2.4.ensembl.grch37.json.gz) - 22Mb
+* [Ensembl 38 only](http://cdot.cc/download/cdot-0.2.4.ensembl.grch38.json.gz) - 34Mb
 
 ### Loading in HGVS libraries
 
