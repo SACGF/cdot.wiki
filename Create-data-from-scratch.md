@@ -13,11 +13,11 @@ python3 -m pip install git+https://github.com/htseq/htseq#egg=HTSeq  # Need late
 This requires a 3 gigs of disk space and 4 gigs of RAM
 
 ```
-export CDOT_VERSION=0.2.1
 export CDOT_DATA_DIR=/data/gene_annotation # Change to location
 
 cd ${CDOT_DATA_DIR}
 git clone https://github.com/SACGF/cdot  # generation scripts not copied into path with PyPi install
+python3 -m pip install .  # install package
 
 ${CDOT_DATA_DIR}/cdot/generate_transcript_data/all_transcripts.sh
 ```
