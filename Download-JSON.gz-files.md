@@ -18,8 +18,8 @@ You can pass a list of JSON.gz files to the HGVS loaders, eg to load both RefSeq
 
 ```
 local_json = [
-    "./cdot-0.2.6.refseq.grch37_grch38.json.gz",
-    "./cdot-0.2.6.ensembl.grch37_grch38.json.gz",
+    "./cdot-0.2.7.refseq.grch37_grch38.json.gz",
+    "./cdot-0.2.7.ensembl.grch37_grch38.json.gz",
 ]
 hdp = JSONDataProvider(local_json)
 ```
