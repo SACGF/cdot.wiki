@@ -5,7 +5,7 @@ Most users of cdot will use the REST API or download existing JSON files, so the
 
 ```
 sudo apt -y install postgresql-client-12 # Need psql to extract UTA transcripts
-python3 -m pip install git+https://github.com/htseq/htseq#egg=HTSeq  # Need latest version to handle 109.20211119 GFF3
+python3 -m pip install --upgrade htseq # Need version after 2.0.2 to handle 109.20211119 GFF3
 ```
 
 ### Download and generate all transcripts
