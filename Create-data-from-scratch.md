@@ -13,6 +13,7 @@ python3 -m pip install --upgrade htseq # Need version after 2.0.2 to handle 109.
 This requires a 3 gigs of disk space and 4 gigs of RAM
 
 ```
+export EMAIL=your@email.com  # change to your email - used for NCBI API calls
 export CDOT_DATA_DIR=/data/gene_annotation # Change to location
 
 cd ${CDOT_DATA_DIR}
