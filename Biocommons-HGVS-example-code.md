@@ -1,4 +1,4 @@
-### HGVS to VCF
+### Convert transcript (c.) to genomic (g.)
 
 ```
 import hgvs
@@ -17,7 +17,7 @@ var_c = hp.parse_hgvs_variant('NM_001637.3:c.1582G>A')
 am.c_to_g(var_c)
 ```
 
-### VCF to HGVS
+### Convert genomic (g.) to transcript (c.)
 
 ```
 from cdot.hgvs.dataproviders import JSONDataProvider, RESTDataProvider
