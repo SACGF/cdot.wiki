@@ -19,4 +19,18 @@ am.c_to_g(var_c)
 
 ### VCF to HGVS
 
-TODO...
+```
+from cdot.hgvs.dataproviders import JSONDataProvider, RESTDataProvider
+import hgvs.parser
+import hgvs.assemblymapper
+
+hp = hgvs.parser.Parser()
+hdp = RESTDataProvider()
+am = hgvs.assemblymapper.AssemblyMapper(hdp,
+					assembly_name='GRCh37', alt_aln_method='splign',
+					replace_reference=True)
+
+var_g = hp.parse_hgvs_variant('NC_000007.13:g.36561662C>T')
+am.g_to_c(var_g, 'NM_001637.3')
+```
+
