@@ -10,7 +10,10 @@ We have written a SeqRepo replacement that builds transcript sequences by pastin
 
 ## Install
 
-The fasta files need to be bgzipped, so they can have random access. To do this as you download them:
+The fasta files need to be bgzipped then indexed with samtools, so they can have random access. You need ```samtools``` and ```bgzip``` installed.
+
+To do this as you download them:
+
 
 ```
 # GRCh37
@@ -20,7 +23,6 @@ samtools faidx GCF_000001405.25_GRCh37.p13_genomic.fna.gz
 
 ```
 # GRCh38
-FASTA_FILE=GCF_000001405.39_GRCh38.p13_genomic.fna.gz
 wget --quiet -O - https://ftp.ncbi.nlm.nih.gov/genomes/refseq/vertebrate_mammalian/Homo_sapiens/all_assembly_versions/GCF_000001405.39_GRCh38.p13/GCF_000001405.39_GRCh38.p13_genomic.fna.gz | gzip -d | bgzip > GCF_000001405.39_GRCh38.p13_genomic.fna.gz
 samtools faidx GCF_000001405.39_GRCh38.p13_genomic.fna.gz
 ```
