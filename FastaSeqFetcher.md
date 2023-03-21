@@ -53,4 +53,4 @@ The errors that could occur from a genome/transcript mismatch are:
 
 When choosing what genome reference to use, we take the first one that has a contig we have a mapping for. If you want to ensure a certain build is used, you need to instantiate ```FastaSeqFetcher()``` with just one genome, then only convert HGVS using that genome.
 
-It's not clear how often this will fail. The test/benchmark_hgvs.py script uses 500 random ClinVar c.HGVS records, and all converted without any issues.
+It's not clear how often this will fail. The test/benchmark_hgvs.py script uses 500 random ClinVar matched g.HGVS and c.HGVS records, and all converted without any issues.
