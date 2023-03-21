@@ -27,6 +27,21 @@ wget --quiet -O - https://ftp.ncbi.nlm.nih.gov/genomes/refseq/vertebrate_mammali
 samtools faidx GCF_000001405.39_GRCh38.p13_genomic.fna.gz
 ```
 
+### Usage
+
+Create an instance referencing a bgzipped, samtools indexed fasta then pass it via the ```seqfetcher``` keyword argument on the cdot data provider classes.
+
+```
+seqfetcher = FastaSeqFetcher("/data/fasta/GCF_000001405.39_GRCh38.p13_genomic.fna.gz")
+hdp = JSONDataProvider(["./cdot-0.2.14.refseq.grch38.json.gz"], seqfetcher=seqfetcher)
+```
+
+We provide ```ChainedSeqFetcher``` a helper class that allows you to use the default SeqFetcher, and only fall back on FastaSeqFetcher when no transcripts are available.
+
+```
+seqfetcher = ChainedSeqFetcher(SeqFetcher(), FastaSeqFetcher(fasta_filename))
+```
+
 ### Warnings / Transcript vs genome differences
 
 Ensembl transcripts always match the genome reference - this only affects RefSeq where genome/transcripts.
