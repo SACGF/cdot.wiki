@@ -6,7 +6,7 @@ cdot collects as many transcripts as possible, and some of these are not in SeqR
 
 We have written a SeqRepo replacement that builds transcript sequences by pasting together exons from the genome. This means that every cdot transcript is now resolvable.
 
-**Warning: Transcript sequences may differ from a genome sequence - so do this at your own risk!**
+**Warning: Transcript sequences may differ from a genome sequence - so do this at your own risk!** (see section below)
 
 ## Install
 
