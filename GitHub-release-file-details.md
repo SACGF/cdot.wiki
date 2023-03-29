@@ -18,7 +18,7 @@ When generating these historical files, we use gene/transcript version from the 
 
 As files above contain the most recent transcript, if you want the transcript versions / gene symbols to match exactly what was in a release, you need to use .json.gz files produced from a single GTF release.
 
-We host some of the versions used in the [VariantGrid](https://github.com/SACGF/variantgrid), where they match the [Release version used in a Ensembl VEP](https://asia.ensembl.org/info/docs/tools/vep/script/vep_cache.html#cache_content) annotation, eg:
+We host some of the versions used in [VariantGrid](https://github.com/SACGF/variantgrid), where they match the [Release version used in a Ensembl VEP](https://asia.ensembl.org/info/docs/tools/vep/script/vep_cache.html#cache_content) annotation, eg:
 
 | Annotation Consortium | Build | Example File | VEP release
 | ------------- | ------------- |------------- |------------- |
