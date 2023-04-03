@@ -1,4 +1,4 @@
-### Setup
+### Setup / Get data
 
 ```
 # Get FASTA
@@ -6,7 +6,7 @@ wget --quiet -O - https://ftp.ncbi.nlm.nih.gov/genomes/refseq/vertebrate_mammali
 samtools faidx GCF_009914755.1_T2T-CHM13v2.0_genomic.fna.gz
 
 # Get cdot data
-
+wget https://github.com/SACGF/cdot/releases/download/v0.2.14/cdot-0.2.15.GCF_009914755.1_T2T-CHM13v2.0_genomic.gff.json.gz
 ```
 
 
